@@ -8,6 +8,7 @@
     "streetsidesoftware.code-spell-checker",
     "github.vscode-github-actions",
     "pkief.material-icon-theme",
-    "ms-dotnettools.csdevkit"
+    "ms-dotnettools.csdevkit",
+    "shd101wyy.markdown-preview-enhanced"
   ]
 }

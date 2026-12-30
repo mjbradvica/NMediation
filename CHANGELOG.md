@@ -1,5 +1,11 @@
 # Changelog
 
+## 12-30-2026
+
+- added support for .NET 11
+- removed outdated .NET versions
+- documentation and configuration updates
+
 ## 7-14-2026
 
 - dotnet dependencies updated
