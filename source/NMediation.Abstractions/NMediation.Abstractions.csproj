@@ -6,14 +6,14 @@
     <Authors>Michael Bradvica</Authors>
     <Company>Simplex Software LLC.</Company>
     <Description>An implementation of the Mediator and Event patterns for .NET.</Description>
-	  <Copyright>Copyright (c) Simplex Software LLC 2026. All rights reserved.</Copyright>
+	  <Copyright>Copyright (c) Simplex Software LLC 2027. All rights reserved.</Copyright>
     <PackageProjectUrl>https://github.com/mjbradvica/NMediation</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/mjbradvica/NMediation</RepositoryUrl>
     <PackageTags>mediator, event, design-patterns</PackageTags>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>logo.png</PackageIcon>
-    <Version>0.9.3</Version>
+    <Version>1.11.1</Version>
   </PropertyGroup>
 
     <ItemGroup>

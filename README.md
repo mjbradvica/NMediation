@@ -2,6 +2,8 @@
 
 Simple, easy mediation and publishing for dotnet.
 
+Used with [MediationBuddy](https://github.com/mjbradvica/MediationBuddy) for the best value.
+
 ![TempIcon](https://i.imgur.com/hJSXnqi.png)
 
 ![build-status](https://github.com/mjbradvica/NMediation/workflows/build-test/badge.svg) ![downloads](https://img.shields.io/nuget/dt/NMediation) ![nuget](https://img.shields.io/nuget/v/NMediation) ![activity](https://img.shields.io/github/last-commit/mjbradvica/NMediation/master)
