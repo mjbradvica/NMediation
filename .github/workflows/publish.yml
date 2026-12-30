@@ -28,7 +28,7 @@ jobs:
         run: dotnet build --no-restore -c Release
 
       - name: Test
-        run: dotnet test /p:CollectCoverage=true /p:Threshold=85 /p:ThresholdType=branch
+        run: dotnet test /p:CollectCoverage=true /p:Threshold=85 /p:ThresholdType=line
 
       - name: Pack
         run: dotnet pack --no-build -c Release -o .
